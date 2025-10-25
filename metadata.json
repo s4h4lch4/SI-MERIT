@@ -1,0 +1,5 @@
+{
+  "name": "SI-MERIT: AI-Powered ASN Performance Management",
+  "description": "A prototype web application for assessing and monitoring the performance of state civil apparatus (ASN) based on competence and performance, featuring AI scoring and human validation. Designed for the AI ASN Digital 2025 hackathon.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SI-MERIT :: AI ASN Digital 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#0284c7', // sky-600
+              'secondary': '#f0f9ff', // sky-50
+              'accent': '#fbbf24', // amber-400
+            },
+          },
+        },
+      }
+    </script>
+    <!--
+    HOW TO RUN THIS APPLICATION:
+    1. Ensure you have Node.js and npm installed.
+    2. Save all the files from the XML response into their respective directories as specified in the <file> tags.
+    3. Open your terminal in the root directory where you saved the files.
+    4. Install the required dependencies by running:
+       npm install react react-dom recharts
+    5. Install the TypeScript types for these dependencies:
+       npm install -D @types/react @types/react-dom
+    6. Since this is a Vite-like setup, you would typically use a development server. Install Vite:
+       npm install -D vite @vitejs/plugin-react
+    7. Create a `vite.config.ts` file with the following content:
+       import { defineConfig } from 'vite'
+       import react from '@vitejs/plugin-react'
+
+       export default defineConfig({
+         plugins: [react()],
+       })
+    8. Start the development server by running:
+       npm run dev
+       (You might need to add `"dev": "vite"` to the "scripts" section of your package.json)
+    9. Open the URL provided in your terminal (usually http://localhost:5173) in your web browser.
+    -->
+  <script type="importmap">
+{
+  "imports": {
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
